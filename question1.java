@@ -26,7 +26,5 @@ public class question1 {
         System.out.println("Cess: " + cess);
         System.out.println("Total Tax: " + totaltax);
         System.out.println("Net Take-Home: " + nettakeHome);
-
-        sc.close();
     }
 }
