@@ -2,11 +2,13 @@ import java.util.*;
 
 public class question3 {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-        String[] parts = input.next().split("-");
+        Scanner sc = new Scanner(System.in);
+
+        String[] parts = sc.next().split("-");
         int day = Integer.parseInt(parts[0]);
         int month = Integer.parseInt(parts[1]);
         int year = Integer.parseInt(parts[2]);
+
         int[] monthdays = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
         if (month == 2 && year % 4 == 0 && (year % 100 != 0 || year % 400 == 0)) {
             monthdays[1] = 29;
