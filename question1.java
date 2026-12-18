@@ -6,26 +6,26 @@ public class question1 {
         Scanner sc = new Scanner(System.in);
         int income = sc.nextInt();
 
-        int baseTax;
+        int basetax;
 
         if (income <= 300000) {
-            baseTax = 0;
+            basetax = 0;
         } else if (income <= 700000) {
-            baseTax = (income - 300000) * 5 / 100;
+            basetax = (income - 300000) * 5 / 100;
         } else if (income <= 1200000) {
-            baseTax = 20000 + (income - 700000) * 10 / 100;
+            basetax = 20000 + (income - 700000) * 10 / 100;
         } else {
-            baseTax = 70000 + (income - 1200000) * 15 / 100;
+            basetax = 70000 + (income - 1200000) * 15 / 100;
         }
 
-        int cess = baseTax * 4 / 100;
-        int totalTax = baseTax + cess;
-        int netTakeHome = income - totalTax;
+        int cess = basetax * 4 / 100;
+        int totaltax = basetax + cess;
+        int nettakeHome = income - totaltax;
 
-        System.out.println("Base Tax: " + baseTax);
+        System.out.println("Base Tax: " + basetax);
         System.out.println("Cess: " + cess);
-        System.out.println("Total Tax: " + totalTax);
-        System.out.println("Net Take-Home: " + netTakeHome);
+        System.out.println("Total Tax: " + totaltax);
+        System.out.println("Net Take-Home: " + nettakeHome);
 
         sc.close();
     }
