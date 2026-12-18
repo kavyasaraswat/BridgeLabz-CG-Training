@@ -1,6 +1,5 @@
 
 import java.util.*;
-
 public class question1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -26,7 +25,5 @@ public class question1 {
         System.out.println("Cess: " + cess);
         System.out.println("Total Tax: " + totaltax);
         System.out.println("Net Take-Home: " + nettakeHome);
-
-        sc.close();
     }
 }
