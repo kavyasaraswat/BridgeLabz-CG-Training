@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class question4 {
+public class Hourhand_angle {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
