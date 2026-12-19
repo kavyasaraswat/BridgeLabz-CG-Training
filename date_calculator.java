@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class question3 {
+public class date_calculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
